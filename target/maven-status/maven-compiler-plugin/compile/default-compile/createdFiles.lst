@@ -1,0 +1,5 @@
+com\example\model\Product.class
+com\example\service\ProductService.class
+com\example\App.class
+com\example\service\CartService.class
+com\example\service\PaymentService.class
